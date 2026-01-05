@@ -1,8 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frontend Web3 Assessment
+
+A static portfolio page UI with placeholder components for wallet data. This project serves as a base template for candidates to implement wallet connection and data retrieval using Bittensor.
+
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+### Development
+
+Run the development server:
 
 ```bash
 npm run dev
@@ -10,27 +30,51 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Assessment Task
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Objective
 
-## Learn More
+Implement wallet connection and data retrieval functionality using Bittensor. The UI components are already in place - you need to connect them to real data.
 
-To learn more about Next.js, take a look at the following resources:
+### Requirements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Wallet Connection**
+   - Implement wallet connection functionality (e.g., using Polkadot.js extension)
+   - Handle connection state management
+   - Store and display the connected wallet address
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. **Data Retrieval**
+   - Retrieve TAO balance from the Bittensor network
+   - Fetch staking information:
+     - Total staked TAO
+     - Number of active validators
+     - Rewards earned
+   - Display UID information (if applicable)
 
-## Deploy on Vercel
+3. **State Management**
+   - Properly handle connection/disconnection states
+   - Manage loading states while fetching data
+   - Handle errors appropriately (network errors, wallet not found, etc.)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. **User Experience**
+   - Provide clear feedback during connection process
+   - Display error messages when something goes wrong
+   - Ensure the UI updates reactively when wallet state changes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Technologies
+
+- **Next.js 14** - React framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **React 18** - UI library
+
+## Build
+
+```bash
+npm run build
+```
