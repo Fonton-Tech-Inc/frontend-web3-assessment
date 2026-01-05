@@ -45,10 +45,11 @@ export default function PortfolioStats({
       {stats.map((stat, index) => (
         <div
           key={index}
-          className="p-6 bg-gray-900/50 backdrop-blur-sm rounded-xl border border-gray-800/50 shadow-lg hover:shadow-xl hover:border-blue-500/30 transition-all duration-200"
+          className="p-6 bg-gray-900/50 backdrop-blur-sm rounded-xl border border-gray-800/50 shadow-lg hover:shadow-xl hover:border-blue-500/30 transition-all duration-200 animate-in fade-in slide-in-from-bottom duration-500"
+          style={{ animationDelay: `${index * 100}ms` }}
         >
           <div className="flex items-center justify-between mb-4">
-            <span className="text-3xl">{stat.icon}</span>
+            <span className="text-3xl animate-in zoom-in duration-500 delay-300">{stat.icon}</span>
             <span className="text-xs font-medium text-gray-400 uppercase tracking-wide">
               {stat.label}
             </span>

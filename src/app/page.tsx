@@ -19,7 +19,7 @@ export default function Home() {
       <Header />
       
       <main className="container mx-auto px-6 py-12 max-w-7xl">
-        <div className="mb-12 text-center">
+        <div className="mb-12 text-center animate-in fade-in slide-in-from-bottom duration-700">
           <h2 className="text-5xl font-bold text-white mb-4 bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
             Your Bittensor Portfolio
           </h2>
@@ -28,7 +28,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="mb-8">
+        <div className="mb-8 animate-in fade-in slide-in-from-bottom duration-700 delay-150">
           <WalletInfo
             address={walletAddress}
             balance={taoBalance}
@@ -36,7 +36,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="mb-12">
+        <div className="mb-12 animate-in fade-in slide-in-from-bottom duration-700 delay-300">
           <h3 className="text-3xl font-semibold text-white mb-8">
             Portfolio Statistics
           </h3>
@@ -49,7 +49,7 @@ export default function Home() {
         </div>
 
         {!isWalletConnected && (
-          <div className="mt-16 p-8 bg-gray-900/50 backdrop-blur-sm border border-gray-800/50 rounded-xl">
+          <div className="mt-16 p-8 bg-gray-900/50 backdrop-blur-sm border border-gray-800/50 rounded-xl animate-in fade-in slide-in-from-bottom duration-700 delay-500">
             <h3 className="text-xl font-semibold text-white mb-4">
               Implementation Instructions
             </h3>

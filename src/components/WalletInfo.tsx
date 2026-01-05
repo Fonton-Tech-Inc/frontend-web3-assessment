@@ -13,7 +13,7 @@ export default function WalletInfo({
 }: WalletInfoProps) {
   if (!isConnected) {
     return (
-      <div className="p-8 bg-gray-900/50 backdrop-blur-sm rounded-xl border-2 border-dashed border-gray-800/50">
+      <div className="p-8 bg-gray-900/50 backdrop-blur-sm rounded-xl border-2 border-dashed border-gray-800/50 animate-in fade-in duration-500">
         <p className="text-gray-400 text-center">
           No wallet connected
         </p>
@@ -27,13 +27,13 @@ export default function WalletInfo({
   };
 
   return (
-    <div className="p-8 bg-gray-900/50 backdrop-blur-sm rounded-xl border border-gray-800/50 shadow-lg">
+    <div className="p-8 bg-gray-900/50 backdrop-blur-sm rounded-xl border border-gray-800/50 shadow-lg animate-in fade-in zoom-in duration-500">
       <h2 className="text-2xl font-semibold mb-6 text-white">
         Wallet Information
       </h2>
       
       <div className="space-y-6">
-        <div>
+        <div className="animate-in fade-in slide-in-from-left duration-500 delay-100">
           <label className="text-sm font-medium text-gray-400 uppercase tracking-wide">
             Address
           </label>
@@ -42,7 +42,7 @@ export default function WalletInfo({
           </p>
         </div>
         
-        <div>
+        <div className="animate-in fade-in slide-in-from-left duration-500 delay-200">
           <label className="text-sm font-medium text-gray-400 uppercase tracking-wide">
             TAO Balance
           </label>
